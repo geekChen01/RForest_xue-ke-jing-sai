@@ -1,5 +1,8 @@
 # 学科竞赛 学习资源
 
+> 🌲 主仓库 · [资源森林 RForest（GitHub）](https://github.com/geekChen01/Resources-Forest) ｜ [Gitee 镜像](https://gitee.com/OpenSourceWalker/Resources-Forest)
+
+
 ## 课程总览
 
 | 课程 | 说明 | 资源状态 |
